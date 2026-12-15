@@ -18,7 +18,7 @@ The full licence text is in the `LICENSE` file.
 | `data/test-questions.json` | Questions the campaign wrote to test the site's AI answers (no visitor questions). |
 | `build.mjs` | Regenerates everything from a copy of the site repo: `node build.mjs <path-to-site-repo> [ref]`. |
 
-Built from site repo commit `d36a6492`. Last full recheck of every statute: November 24, 2026. The Standard's next yearly review: 2027-07-01.
+Built from site repo commit `b5d89572`. Each record carries its own checked date (field `checked`). The Standard's next yearly review: 2027-07-01.
 
 ## The groups
 
@@ -75,7 +75,7 @@ A state meets the #AutoErase™ Standard when its law:
 
 **The AutoErase™ Seal:**
 
-- Platinum Seal, certified by The #AutoErase™ Campaign: meets all 7.
+- Platinum Seal, certified by The AutoErase™ Campaign: meets all 7.
 - Gold Seal: meets rules 1, 2 and 3, plus at least 2 of rules 4 to 7.
 - Silver Seal: meets rule 1, plus at least 2 of the others.
 - Bronze Seal: clears some non-conviction arrests automatically, but not all of them.
@@ -85,7 +85,7 @@ A state meets the #AutoErase™ Standard when its law:
 
 Cite the state page for a single state, for example "Florida: is an arrest record cleared automatically? #AutoErase, https://autoerase.org/states/florida/, accessed <date>". For the whole data set:
 
-> The #AutoErase™ Campaign. *#AutoErase 50-state and D.C. arrest-record law data*, version 2026-12-15. autoerase.org. Built from the autoerase.org state pages, site repo commit d36a6492.
+> The AutoErase™ Campaign. *#AutoErase 50-state and D.C. arrest-record law data*, version 2026-12-15. autoerase.org. Built from the autoerase.org state pages, site repo commit b5d89572.
 
 Each record has its own `checked` date and `checked_source`. Please quote that date when you use a state's row, because laws change.
 

@@ -19,7 +19,9 @@ const listStates = () => REF === 'worktree' ? null
   : execFileSync('git', ['-C', REPO, 'ls-tree', '-d', '--name-only', REF, 'states/'], { encoding: 'utf8' }).split('\n').filter(Boolean);
 const COMMIT = REF === 'worktree' ? 'worktree' : execFileSync('git', ['-C', REPO, 'rev-parse', '--short=8', REF], { encoding: 'utf8' }).trim();
 const BASE = 'https://autoerase.org';
-const out = (p, s) => { mkdirSync(dirname(join(HERE, p)), { recursive: true }); writeFileSync(join(HERE, p), s); };
+// The campaign's name is always "The AutoErase™ Campaign" (Sizwe, Dec 15 2026); the #AutoErase™ Standard keeps its hash.
+const NAME = s => String(s).split('The #AutoErase™ Campaign').join('The AutoErase™ Campaign');
+const out = (p, s) => { mkdirSync(dirname(join(HERE, p)), { recursive: true }); writeFileSync(join(HERE, p), NAME(s)); };
 
 // ---------- small helpers ----------
 const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', rsquo: '’', lsquo: '‘', ldquo: '“', rdquo: '”', ndash: '–', mdash: '—', hellip: '…', sect: '§' };
@@ -213,7 +215,7 @@ The full licence text is in the \`LICENSE\` file.
 | \`data/test-questions.json\` | Questions the campaign wrote to test the site's AI answers (no visitor questions). |
 | \`build.mjs\` | Regenerates everything from a copy of the site repo: \`node build.mjs <path-to-site-repo> [ref]\`. |
 
-Built from site repo commit \`${COMMIT}\`. Last full recheck of every statute: ${LAW.checked}. The Standard's next yearly review: ${STD.review}.
+Built from site repo commit \`${COMMIT}\`. Each record carries its own checked date (field \`checked\`). The Standard's next yearly review: ${STD.review}.
 
 ## The groups
 
