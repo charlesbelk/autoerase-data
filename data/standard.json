@@ -1,0 +1,147 @@
+{
+ "_source": "data/standard.json in the autoerase.org site repo, \"text\" and \"review\" only, copied as published (state-by-state points are in states.json under seal_points).",
+ "review": "2027-07-01",
+ "text": {
+  "mission": {
+   "en": "When an arrest ends without a conviction, the law itself should erase it: every record of it expunged or destroyed, everywhere, on a set timetable, without the person having to file, apply, pay or ask, and without waiting on anyone to choose to act. Only nameless statistics remain.",
+   "es": "Cuando un arresto termina sin condena, la propia ley debería borrarlo: cada registro de ese arresto eliminado o destruido, en todas partes, en un plazo fijo, sin que la persona tenga que presentar, solicitar, pagar ni pedir nada, y sin esperar a que alguien decida actuar. Solo quedan estadísticas anónimas."
+  },
+  "intro": {
+   "en": "A state meets the #AutoErase™ Standard when its law:",
+   "es": "Un estado cumple el Estándar #AutoErase™ cuando su ley:"
+  },
+  "rules": [
+   {
+    "n": 1,
+    "en": [
+     "Automatic",
+     "clears the record with nothing for the person to file, apply for, pay or ask;"
+    ],
+    "es": [
+     "Automática",
+     "borra el registro sin que la persona tenga que presentar, solicitar, pagar ni pedir nada;"
+    ]
+   },
+   {
+    "n": 2,
+    "en": [
+     "Every outcome",
+     "covers every arrest that ends without a conviction: wrong person, never charged, charges dropped or dismissed, and found not guilty;"
+    ],
+    "es": [
+     "Todos los casos",
+     "cubre todo arresto que termina sin condena: persona equivocada, nunca se presentaron cargos, cargos retirados o desestimados, y veredicto de no culpable;"
+    ]
+   },
+   {
+    "n": 3,
+    "en": [
+     "On time",
+     "clears it within 60 days, and never later than 180 days;"
+    ],
+    "es": [
+     "A tiempo",
+     "lo borra en un plazo de 60 días, y nunca después de 180 días;"
+    ]
+   },
+   {
+    "n": 4,
+    "en": [
+     "Every record",
+     "reaches court, police and state records, and tells the FBI;"
+    ],
+    "es": [
+     "Todos los registros",
+     "abarca los registros judiciales, policiales y estatales, y avisa al FBI;"
+    ]
+   },
+   {
+    "n": 5,
+    "en": [
+     "Erased",
+     "expunges or destroys the record, not just seals it;"
+    ],
+    "es": [
+     "Eliminado",
+     "elimina o destruye el registro, no solo lo sella;"
+    ]
+   },
+   {
+    "n": 6,
+    "en": [
+     "No one in the way",
+     "needs no official to choose to act; a prosecutor may object only for a reason the law names, decided by a court;"
+    ],
+    "es": [
+     "Sin obstáculos",
+     "no necesita que un funcionario decida actuar; un fiscal puede oponerse solo por un motivo que la ley establezca, y un tribunal lo decide;"
+    ]
+   },
+   {
+    "n": 7,
+    "en": [
+     "Right to deny",
+     "lets the person lawfully say the arrest never happened."
+    ],
+    "es": [
+     "Derecho a negar",
+     "permite a la persona decir legalmente que el arresto nunca ocurrió."
+    ]
+   }
+  ],
+  "mapline": {
+   "en": "On this map, a state 'clears some arrest records automatically' when its law clears at least one kind of arrest that ended without a conviction, with nothing for the person to file, apply for, pay or ask, and without waiting for an official to choose to act.",
+   "es": "En este mapa, un estado «borra automáticamente algunos registros de arresto» cuando su ley borra al menos un tipo de arresto que terminó sin condena, sin que la persona tenga que presentar, solicitar, pagar ni pedir nada, y sin esperar a que un funcionario decida actuar."
+  },
+  "seals": [
+   {
+    "tier": "platinum",
+    "en": [
+     "Platinum Seal, certified by The #AutoErase™ Campaign",
+     "meets all 7."
+    ],
+    "es": [
+     "Sello de Platino, certificado por The #AutoErase™ Campaign",
+     "cumple los 7."
+    ]
+   },
+   {
+    "tier": "gold",
+    "en": [
+     "Gold Seal",
+     "meets rules 1, 2 and 3, plus at least 2 of rules 4 to 7."
+    ],
+    "es": [
+     "Sello de Oro",
+     "cumple las reglas 1, 2 y 3, y al menos 2 de las reglas 4 a 7."
+    ]
+   },
+   {
+    "tier": "silver",
+    "en": [
+     "Silver Seal",
+     "meets rule 1, plus at least 2 of the others."
+    ],
+    "es": [
+     "Sello de Plata",
+     "cumple la regla 1, y al menos 2 de las demás."
+    ]
+   },
+   {
+    "tier": "bronze",
+    "en": [
+     "Bronze Seal",
+     "clears some non-conviction arrests automatically, but not all of them."
+    ],
+    "es": [
+     "Sello de Bronce",
+     "borra automáticamente algunos arrestos sin condena, pero no todos."
+    ]
+   }
+  ],
+  "noseal": {
+   "en": "No Seal (Petition-Only): the person has to file, apply, pay or ask. This sits below the scale and isn't a tier.",
+   "es": "Sin Sello (solo por petición): la persona tiene que presentar, solicitar, pagar o pedir. Esto queda por debajo de la escala y no es un nivel."
+  }
+ }
+}
